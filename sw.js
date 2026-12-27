@@ -1,4 +1,4 @@
-const CACHE_NAME = 'so-cap-2-pwa-v2';
+const CACHE_NAME = 'so-cap-2-pwa-v4';
 const CORE_ASSETS = [
   './',
   './index.html',
