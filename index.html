@@ -286,8 +286,8 @@
   <main class="container">
     <div class="overview-card">
       <div class="ov-row">
-        <span class="ov-title">Tiến độ Sơ cấp 2 (Bài 01 – Bài 05 · 15 bài tập)</span>
-        <span class="ov-val" id="ovText">0 / 429 câu (0%)</span>
+        <span class="ov-title">Tiến độ Sơ cấp 2 (Bài 01 – Bài 05 · 15 bài tập · v2)</span>
+        <span class="ov-val" id="ovText">0 / 433 câu (0%)</span>
       </div>
       <div class="ov-track"><div class="ov-fill" id="ovFill"></div></div>
     </div>
@@ -341,7 +341,7 @@
           <div>
             <div class="lesson-num-row">
               <span class="badge-live">● Đang mở</span>
-              <span class="lesson-count">67 câu</span>
+              <span class="lesson-count">71 câu</span>
             </div>
             <h2 class="lesson-title">Bài 03: 물건 사기 (2) — Mua sắm (2)</h2>
           </div>
@@ -352,7 +352,7 @@
             <span class="part-prog" id="prog_sc2_03_tu-vung">0/13</span>
           </a><a class="part-btn" href="./bai-03/ngu-phap.html">
             <span class="part-left"><span class="part-icon">📝</span><span class="part-title">Phần 2: Ngữ pháp</span></span>
-            <span class="part-prog" id="prog_sc2_03_ngu-phap">0/37</span>
+            <span class="part-prog" id="prog_sc2_03_ngu-phap">0/41</span>
           </a><a class="part-btn" href="./bai-03/tap-doc.html">
             <span class="part-left"><span class="part-icon">📖</span><span class="part-title">Phần 3: Tập đọc</span></span>
             <span class="part-prog" id="prog_sc2_03_tap-doc">0/17</span>
@@ -410,7 +410,7 @@
   </main>
 
 <script>
-const TRACKED_PARTS = [{"key": "explain2_korean_sc2_bai_01_1_ref_v1", "total": 16, "id": "sc2_01_tu-vung"}, {"key": "explain2_korean_sc2_bai_01_2_ref_v1", "total": 33, "id": "sc2_01_ngu-phap"}, {"key": "explain2_korean_sc2_bai_01_3_ref_v1", "total": 16, "id": "sc2_01_tap-doc"}, {"key": "explain2_korean_sc2_bai_02_1_ref_v1", "total": 11, "id": "sc2_02_tu-vung"}, {"key": "explain2_korean_sc2_bai_02_2_ref_v1", "total": 69, "id": "sc2_02_ngu-phap"}, {"key": "explain2_korean_sc2_bai_02_3_ref_v1", "total": 15, "id": "sc2_02_tap-doc"}, {"key": "explain2_korean_sc2_bai_03_1_ref_v1", "total": 13, "id": "sc2_03_tu-vung"}, {"key": "explain2_korean_sc2_bai_03_2_ref_v1", "total": 37, "id": "sc2_03_ngu-phap"}, {"key": "explain2_korean_sc2_bai_03_3_ref_v1", "total": 17, "id": "sc2_03_tap-doc"}, {"key": "explain2_korean_sc2_bai_04_1_ref_v1", "total": 27, "id": "sc2_04_tu-vung"}, {"key": "explain2_korean_sc2_bai_04_2_ref_v1", "total": 55, "id": "sc2_04_ngu-phap"}, {"key": "explain2_korean_sc2_bai_04_3_ref_v1", "total": 18, "id": "sc2_04_tap-doc"}, {"key": "explain2_korean_sc2_bai_05_1_ref_v1", "total": 23, "id": "sc2_05_tu-vung"}, {"key": "explain2_korean_sc2_bai_05_2_ref_v1", "total": 59, "id": "sc2_05_ngu-phap"}, {"key": "explain2_korean_sc2_bai_05_3_ref_v1", "total": 20, "id": "sc2_05_tap-doc"}];
+const TRACKED_PARTS = [{"key": "korean_sc2_bai01_tuvung_v2", "total": 16, "id": "sc2_01_tu-vung"}, {"key": "korean_sc2_bai01_nguphap_v2", "total": 33, "id": "sc2_01_ngu-phap"}, {"key": "korean_sc2_bai01_tapdoc_v2", "total": 16, "id": "sc2_01_tap-doc"}, {"key": "korean_sc2_bai02_tuvung_v2", "total": 11, "id": "sc2_02_tu-vung"}, {"key": "korean_sc2_bai02_nguphap_v2", "total": 69, "id": "sc2_02_ngu-phap"}, {"key": "korean_sc2_bai02_tapdoc_v2", "total": 15, "id": "sc2_02_tap-doc"}, {"key": "korean_sc2_bai03_tuvung_v2", "total": 13, "id": "sc2_03_tu-vung"}, {"key": "korean_sc2_bai03_nguphap_v2", "total": 41, "id": "sc2_03_ngu-phap"}, {"key": "korean_sc2_bai03_tapdoc_v2", "total": 17, "id": "sc2_03_tap-doc"}, {"key": "korean_sc2_bai04_tuvung_v2", "total": 27, "id": "sc2_04_tu-vung"}, {"key": "korean_sc2_bai04_nguphap_v2", "total": 55, "id": "sc2_04_ngu-phap"}, {"key": "korean_sc2_bai04_tapdoc_v2", "total": 18, "id": "sc2_04_tap-doc"}, {"key": "korean_sc2_bai05_tuvung_v2", "total": 23, "id": "sc2_05_tu-vung"}, {"key": "korean_sc2_bai05_nguphap_v2", "total": 59, "id": "sc2_05_ngu-phap"}, {"key": "korean_sc2_bai05_tapdoc_v2", "total": 20, "id": "sc2_05_tap-doc"}];
 const HUB_THEME_KEY = 'tranghoctienghan_hub_theme';
 
 function applyHubTheme(theme) {
