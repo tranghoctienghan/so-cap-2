@@ -2,7 +2,7 @@
 
 **Trang mục lục trực tuyến (HTTPS):** https://tranghoctienghan.github.io/so-cap-2/
 
-## Danh sách bài học đã mở (Bài 01 – 05 & Bài 11 – 15 · 30 bài tập)
+## Danh sách bài học đã mở (Bài 01 – 05 & Bài 11 – 15 · 30 bài tập · 832 câu)
 
 | Bài | Từ vựng | Ngữ pháp | Tập đọc |
 | :--- | :--- | :--- | :--- |
@@ -11,7 +11,6 @@
 | **Bài 03: 물건 사기 (2) — Mua sắm (2)** | [13 câu](https://tranghoctienghan.github.io/so-cap-2/bai-03/tu-vung.html) | [41 câu](https://tranghoctienghan.github.io/so-cap-2/bai-03/ngu-phap.html) | [17 câu](https://tranghoctienghan.github.io/so-cap-2/bai-03/tap-doc.html) |
 | **Bài 04: 병원 — Bệnh viện** | [27 câu](https://tranghoctienghan.github.io/so-cap-2/bai-04/tu-vung.html) | [55 câu](https://tranghoctienghan.github.io/so-cap-2/bai-04/ngu-phap.html) | [18 câu](https://tranghoctienghan.github.io/so-cap-2/bai-04/tap-doc.html) |
 | **Bài 05: 편지 — Thư tín** | [23 câu](https://tranghoctienghan.github.io/so-cap-2/bai-05/tu-vung.html) | [59 câu](https://tranghoctienghan.github.io/so-cap-2/bai-05/ngu-phap.html) | [20 câu](https://tranghoctienghan.github.io/so-cap-2/bai-05/tap-doc.html) |
-
 | **Bài 11: 날씨 — Thời tiết** | [18 câu](https://tranghoctienghan.github.io/so-cap-2/bai-11/tu-vung.html) | [56 câu](https://tranghoctienghan.github.io/so-cap-2/bai-11/ngu-phap.html) | [11 câu](https://tranghoctienghan.github.io/so-cap-2/bai-11/tap-doc.html) |
 | **Bài 12: 전화 (1) — Điện thoại (1)** | [14 câu](https://tranghoctienghan.github.io/so-cap-2/bai-12/tu-vung.html) | [35 câu](https://tranghoctienghan.github.io/so-cap-2/bai-12/ngu-phap.html) | [8 câu](https://tranghoctienghan.github.io/so-cap-2/bai-12/tap-doc.html) |
 | **Bài 13: 생일 — Sinh nhật** | [12 câu](https://tranghoctienghan.github.io/so-cap-2/bai-13/tu-vung.html) | [34 câu](https://tranghoctienghan.github.io/so-cap-2/bai-13/ngu-phap.html) | [10 câu](https://tranghoctienghan.github.io/so-cap-2/bai-13/tap-doc.html) |
